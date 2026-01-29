@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>lab 9b,c</title>
+</head>
+<body>
+    <h2>lab 9b,c experiments</h2>
+      <form>
+        username: <input type="text" id="name"> <br>
+        mobile:<input type="number" id="mobile"> <br>
+        Email: <input type="text" id="email"> <br>
+        <button type="button" onclick="validate()">
+            validate</button>
+ </form>
+    <script> 
+    function validate() {
+        let name = document.getElementById("name").value
+        let mobile = document.getElementById("mobile").value
+        let email = document.getElementById("email").value
+            console.log(name,mobile,email)
+            let nameReg=/^[A-Za-z][A-Za-z0-9]{5,}$/
+            if(!nameReg.test(name)){
+            alert("Invalid Name")
+            return false
+    }
+    let mobileReg= /^\[0-9]{10}$/
+    if(!nameReg.test(mobile)){
+            alert("Invalid mobile")
+            return false
+    }
+    let emailReg=/^\w+@\w+\.\w+$/
+    if(!nameReg.test(email)){
+            alert("Invalid email")
+            return false
+         }
+             }     </script>
+</body>
+</html>

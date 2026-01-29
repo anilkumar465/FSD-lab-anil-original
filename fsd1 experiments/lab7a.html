@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <title>7a</title>
+</head>
+<body>
+    <h2>lab 7a eexperiment</h2>
+    <h2 id="heading">Document Object Demo</h2>
+    <button onclick="showDocumentInfo()">Document Info</button>
+    <p id="para"></p>
+    <script>
+        function showDocumentInfo(){
+            document.getElementById("heading").innerHTML="Document Propertis & Methods"
+            console.log("Title",document.title)
+            console.log("URL",document.url)
+            console.log("Last Modified ",document.lastModified)
+        }
+        </script>
+</body>
+</html>
